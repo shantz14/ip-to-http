@@ -1,0 +1,6 @@
+# Zig build cache and output
+.zig-cache/
+zig-out/
+
+# Fetched dependencies (restored by `zig build --fetch`)
+zig-pkg/
